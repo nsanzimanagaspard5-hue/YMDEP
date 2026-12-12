@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 320" width="480" height="320" role="img" aria-label="Financial Literacy - youth entrepreneurship and savings">
+  <defs>
+    <clipPath id="flClip">
+      <rect width="480" height="320" rx="20"/>
+    </clipPath>
+    <linearGradient id="flOverlay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="rgba(80,50,0,0.10)"/>
+      <stop offset="1" stop-color="rgba(80,50,0,0.65)"/>
+    </linearGradient>
+  </defs>
+  <!-- Real photo: young African entrepreneur/business person -->
+  <image clip-path="url(#flClip)" href="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=480&h=320&fit=crop&auto=format" x="0" y="0" width="480" height="320" preserveAspectRatio="xMidYMid slice"/>
+  <rect width="480" height="320" rx="20" fill="url(#flOverlay)"/>
+  <!-- Bottom info bar -->
+  <rect x="0" y="264" width="480" height="56" rx="0" fill="rgba(180,130,20,0.92)"/>
+  <text x="20" y="288" font-family="Poppins,Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">Financial Literacy</text>
+  <text x="20" y="308" font-family="Open Sans,Arial,sans-serif" font-size="11" fill="rgba(255,255,255,0.9)">Saving · Budgeting · Ejo Heza · Entrepreneurship</text>
+  <!-- Top badge -->
+  <rect x="16" y="16" width="44" height="44" rx="12" fill="rgba(201,151,26,0.92)"/>
+  <text x="38" y="44" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" fill="#fff">💰</text>
+</svg>

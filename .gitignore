@@ -1,0 +1,123 @@
+
+# ==========================================================
+# DEPENDENCIES
+# ==========================================================
+/vendor/
+/node_modules/
+
+# ==========================================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==========================================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Private configuration files
+/secrets.php
+/config.php
+/database.php
+/mailer.php
+
+/config/local.php
+/config/secrets.php
+/config/ai.php
+/config/config.php
+/config/database.php
+/config/database.local.php
+/config/paypack-config.php
+/config/tinymce.php
+
+# Private service credentials and mail configuration
+/includes/brevo_mailer.php
+/includes/paypack-service.php
+/includes/mailer.php
+
+# ==========================================================
+# PRIVATE DOCUMENTS AND CREDENTIAL-BEARING FILES
+# ==========================================================
+/YMDEP Paypack*.docx
+
+# ==========================================================
+# DATABASE EXPORTS AND PRIVATE DATA
+# ==========================================================
+/database/ymdep.sql
+/database/complete_ymdep_schema.sql
+/database/*.bak
+/database/*.dump
+/database/*.sqlite
+
+# Private diagnostic files
+/database/_dbg.txt
+/database/_aicli.txt
+/database/_dl.txt
+
+# ==========================================================
+# LOGS, DIAGNOSTICS AND RUNTIME CACHE
+# ==========================================================
+*.log
+/logs/
+/cache/
+/tmp/
+/_diag_smtp_local.php
+/_diag_smtp_control.php
+/_control_out.txt
+/_diag*.php
+/_control*.txt
+
+# Mail and database testing scripts
+/brevo-test.php
+/mail-test.php
+/smtp-test.php
+/test_db.php
+
+# Private diagnostics
+/includes/mail_diagnostics.php
+
+# ==========================================================
+# USER-UPLOADED CONTENT
+# ==========================================================
+# Ignore uploaded content while preserving required directories.
+
+/uploads/*
+
+# Keep upload protection and directory placeholders
+!/uploads/.htaccess
+!/uploads/avatars/
+!/uploads/resources/
+!/uploads/community/
+!/uploads/logo/
+
+!/uploads/avatars/.gitkeep
+!/uploads/resources/.gitkeep
+!/uploads/community/.gitkeep
+!/uploads/logo/.gitkeep
+!/uploads/logo/README.txt
+
+# Uploaded videos
+/ymdepbgvideos/
+
+# ==========================================================
+# TEMPORARY AND BACKUP FILES
+# ==========================================================
+*.tmp
+*.temp
+*.bak
+*.old
+*~
+
+# ==========================================================
+# OPERATING SYSTEM AND EDITOR FILES
+# ==========================================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ==========================================================
+# OTHER LOCAL DEVELOPMENT FILES
+# ==========================================================
+.phpunit.cache/
+/coverage/

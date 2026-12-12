@@ -1,0 +1,77 @@
+/* ===========================================================================
+   assets/css/ymdep-protect.css
+   ---------------------------------------------------------------------------
+   Print / save protection for YEI course content and assessments.
+   Loaded ONLY on the protected pages (course content and tests), so the rest
+   of the site is unaffected.
+
+   WHAT THIS DOES: makes the protected region render as empty paper when the
+   page is printed or exported to PDF.
+
+   WHAT THIS DELIBERATELY DOES NOT DO: hide the page from every user, block
+   scrolling or zoom, or interfere with form fields. Screen-only styling and
+   all interaction stay exactly as before.
+
+   LIMITATION: this cannot stop an operating-system screenshot, a camera, a
+   second device, browser developer tools or a modified client. The real
+   protection for course files is the server-side authorisation that decides
+   whether a request may read a resource at all.
+   =========================================================================== */
+
+@media print {
+  /* Blank the protected region on paper / PDF. */
+  [data-ymdep-protected] {
+    display: none !important;
+  }
+
+  /* Give the reader a short explanation instead of a mysterious blank page. */
+  [data-ymdep-protected-print-note] {
+    display: block !important;
+  }
+}
+
+/* The print note is hidden on screen and only appears on paper. */
+[data-ymdep-protected-print-note] {
+  display: none;
+}
+
+/* --------------------------------------------------------------- on screen */
+@media screen {
+  /* Marks protected regions without changing their look or layout. */
+  [data-ymdep-protected] {
+    -webkit-touch-callout: none;   /* long-press "Copy" on iOS/Android */
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+  }
+
+  /* ...but typing, highlighting and copying inside form controls must keep
+     working, otherwise participants could not answer questions. */
+  [data-ymdep-protected] input,
+  [data-ymdep-protected] textarea,
+  [data-ymdep-protected] select,
+  [data-ymdep-protected] option,
+  [data-ymdep-protected] [contenteditable="true"],
+  [data-ymdep-protected] .form-control,
+  [data-ymdep-protected] .form-select,
+  [data-ymdep-protected] .form-check-input {
+    -webkit-user-select: text;
+    -moz-user-select: text;
+    -ms-user-select: text;
+    user-select: text;
+    -webkit-touch-callout: default;
+  }
+
+  /* Images and videos inside protected content cannot be dragged out. */
+  [data-ymdep-protected] img,
+  [data-ymdep-protected] video,
+  [data-ymdep-protected] iframe {
+    -webkit-user-drag: none;
+    -khtml-user-drag: none;
+    -moz-user-drag: none;
+    -o-user-drag: none;
+    user-drag: none;
+    pointer-events: auto;   /* keep media playable and clickable */
+  }
+}

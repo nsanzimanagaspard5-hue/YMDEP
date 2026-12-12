@@ -1,0 +1,23 @@
+# YMDEP — config/ is SERVER-SIDE ONLY.
+# These files are included from disk by PHP. They must never be served to a
+# browser, because config.php / paypack-config.php contain credentials.
+# Apache 2.4 (InfinityFree):
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+# Apache 2.2 fallback:
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
+
+# Extra belt-and-braces: never serve raw source of anything in this folder.
+<FilesMatch "\.(php|php\d|inc|ini|json|txt|log|env|bak|old|sql)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>

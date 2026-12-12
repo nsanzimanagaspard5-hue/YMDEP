@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 320" width="480" height="320" role="img" aria-label="Mental Health Literacy - youth wellbeing and support">
+  <defs>
+    <clipPath id="mhClip">
+      <rect width="480" height="320" rx="20"/>
+    </clipPath>
+    <linearGradient id="mhOverlay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="rgba(20,60,35,0.10)"/>
+      <stop offset="1" stop-color="rgba(20,60,35,0.65)"/>
+    </linearGradient>
+  </defs>
+  <!-- Real photo: group of young people in discussion/support circle -->
+  <image clip-path="url(#mhClip)" href="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=480&h=320&fit=crop&auto=format" x="0" y="0" width="480" height="320" preserveAspectRatio="xMidYMid slice"/>
+  <rect width="480" height="320" rx="20" fill="url(#mhOverlay)"/>
+  <!-- Bottom info bar -->
+  <rect x="0" y="264" width="480" height="56" rx="0" fill="rgba(46,139,87,0.88)"/>
+  <text x="20" y="288" font-family="Poppins,Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">Mental Health Literacy</text>
+  <text x="20" y="308" font-family="Open Sans,Arial,sans-serif" font-size="11" fill="rgba(255,255,255,0.85)">Emotional Intelligence · Wellbeing · Leadership</text>
+  <!-- Top badge -->
+  <rect x="16" y="16" width="44" height="44" rx="12" fill="rgba(46,139,87,0.92)"/>
+  <text x="38" y="44" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" fill="#fff">🧠</text>
+</svg>

@@ -1,0 +1,153 @@
+/* ============================================================
+   YEI Donation System — donation.css
+   Floating donate button (left side) + modal + form styles.
+   Uses existing YEI CSS variables from main.css.
+   ============================================================ */
+
+/* ── Floating Donate Button (left side) ── */
+.donate-float {
+  position: fixed;
+  left: 20px;
+  bottom: 24px;
+  z-index: 1500;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #C9971A 0%, #e6b020 100%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  box-shadow: 0 6px 20px rgba(201,151,26,.45);
+  border: 0;
+  cursor: pointer;
+  transition: transform .22s, box-shadow .22s;
+  animation: donate-pulse 3s ease-in-out infinite;
+  text-decoration: none;
+}
+.donate-float:hover,
+.donate-float:focus {
+  transform: scale(1.1);
+  box-shadow: 0 8px 28px rgba(201,151,26,.6);
+  color: #fff;
+  outline: none;
+  animation: none;
+}
+@keyframes donate-pulse {
+  0%, 100% { box-shadow: 0 6px 20px rgba(201,151,26,.45); }
+  50%       { box-shadow: 0 6px 28px rgba(201,151,26,.75), 0 0 0 8px rgba(201,151,26,.12); }
+}
+
+.donate-tooltip {
+  position: absolute;
+  left: 68px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #1F3864;
+  color: #fff;
+  font-size: .78rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  padding: 6px 13px;
+  border-radius: 8px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s;
+}
+.donate-float:hover .donate-tooltip,
+.donate-float:focus .donate-tooltip { opacity: 1; }
+
+/* ── Donation Modal ── */
+#donationModal .modal-content {
+  border: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(31,56,100,.18);
+}
+#donationModal .modal-header {
+  background: linear-gradient(135deg, #1F3864 0%, #2c4a80 100%);
+  color: #fff;
+  border: 0;
+  padding: 1.4rem 1.8rem;
+}
+#donationModal .modal-title { color: #fff; font-weight: 800; font-size: 1.2rem; }
+#donationModal .modal-header .btn-close { filter: invert(1) brightness(2); }
+#donationModal .modal-body { padding: 1.6rem 1.8rem; }
+#donationModal .modal-footer { border-top: 1px solid #e5e9ef; padding: 1rem 1.8rem; }
+
+/* Amount preset buttons */
+.donate-amount-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .5rem;
+  margin-bottom: .8rem;
+}
+.donate-amount-btn {
+  border: 2px solid #d4dae3;
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: .55rem .4rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: .88rem;
+  color: #1F3864;
+  cursor: pointer;
+  transition: border-color .18s, background .18s, color .18s;
+  text-align: center;
+}
+.donate-amount-btn:hover,
+.donate-amount-btn.active {
+  border-color: #C9971A;
+  background: rgba(201,151,26,.08);
+  color: #C9971A;
+}
+
+/* Section labels */
+.donate-section-label {
+  font-size: .78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #595959;
+  margin-bottom: .5rem;
+}
+
+/* Trust badges */
+.donate-trust {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  font-size: .78rem;
+  color: #595959;
+  margin-top: .6rem;
+}
+.donate-trust i { color: #2E8B57; }
+
+/* Status states */
+.donate-status-pending  { color: #856404; }
+.donate-status-success  { color: #155724; }
+.donate-status-failed   { color: #721c24; }
+
+/* Result panel shown after submission */
+#donateResult {
+  display: none;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+#donateResult.show { display: block; }
+#donateResult .result-icon { font-size: 3rem; margin-bottom: 1rem; }
+#donateResult .result-ref  { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: .95rem; color: #1F3864; }
+
+/* Spinner inside submit button */
+.donate-spinner { display: none; }
+.donate-submitting .donate-spinner { display: inline-block; }
+.donate-submitting .donate-btn-text { display: none; }
+
+/* Responsive */
+@media (max-width: 575.98px) {
+  .donate-float { left: 14px; bottom: 18px; width: 52px; height: 52px; font-size: 1.3rem; }
+  .donate-amount-grid { grid-template-columns: repeat(2, 1fr); }
+  #donationModal .modal-body { padding: 1.2rem 1.2rem; }
+}

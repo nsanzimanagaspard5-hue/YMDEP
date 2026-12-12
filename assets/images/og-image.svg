@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="YEI - Young Empowerment Initiative Rwanda">
+  <defs>
+    <clipPath id="ogClip">
+      <rect width="1200" height="630"/>
+    </clipPath>
+    <linearGradient id="ogGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="rgba(31,56,100,0.97)"/>
+      <stop offset="0.55" stop-color="rgba(31,56,100,0.88)"/>
+      <stop offset="1" stop-color="rgba(31,56,100,0.30)"/>
+    </linearGradient>
+  </defs>
+  <!-- Background photo -->
+  <image clip-path="url(#ogClip)" href="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&h=630&fit=crop&auto=format" x="0" y="0" width="1200" height="630" preserveAspectRatio="xMidYMid slice"/>
+  <!-- Gradient overlay -->
+  <rect width="1200" height="630" fill="url(#ogGrad)"/>
+  <!-- Logo circle -->
+  <circle cx="140" cy="200" r="70" fill="rgba(255,255,255,0.08)"/>
+  <rect x="100" y="160" width="80" height="80" rx="18" fill="#1F3864"/>
+  <text x="140" y="215" font-family="Poppins,Arial,sans-serif" font-size="42" font-weight="800" fill="#fff" text-anchor="middle">Y</text>
+  <circle cx="168" cy="172" r="10" fill="#C9971A"/>
+  <!-- Main text -->
+  <text x="100" y="310" font-family="Poppins,Arial,sans-serif" font-size="80" font-weight="800" fill="#ffffff">YEI</text>
+  <text x="100" y="370" font-family="Poppins,Arial,sans-serif" font-size="28" font-weight="600" fill="#ffd878">Young Empowerment Initiative</text>
+  <text x="100" y="420" font-family="Open Sans,Arial,sans-serif" font-size="22" fill="rgba(255,255,255,0.88)">Think well, Learn well, Earn well.</text>
+  <!-- Rwanda flag colors bar -->
+  <rect x="100" y="450" width="60" height="8" rx="4" fill="#20603D"/>
+  <rect x="168" y="450" width="60" height="8" rx="4" fill="#FAD201"/>
+  <rect x="236" y="450" width="60" height="8" rx="4" fill="#20603D"/>
+  <!-- URL -->
+  <text x="100" y="510" font-family="Open Sans,Arial,sans-serif" font-size="18" fill="rgba(255,255,255,0.65)">yei.rw</text>
+</svg>

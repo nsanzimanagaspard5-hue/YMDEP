@@ -1,0 +1,7 @@
+/* Digital Literacy pillar accent overrides */
+body.pillar-digital_literacy .ymdep-navbar,
+body.pillar-digital_literacy .page-header,
+body.pillar-digital_literacy .cta-band { background: linear-gradient(135deg, #245d94 0%, var(--digital) 100%); }
+.pillar-accent-line { height: 5px; width: 64px; border-radius: 4px; background: #2E75B6; margin: .8rem 0 1.2rem; }
+.pillar-hero { background: linear-gradient(135deg, #245d94 0%, #2E75B6 60%, #4c8fc4 100%); color: #fff; padding: 4rem 0; }
+.pillar-hero h1 { color: #fff; }

@@ -1,0 +1,141 @@
+/*
+ * ============================================================
+ * YEI AI — dedicated assistant interface (Programs + Dashboards)
+ * SEPARATE from the existing website-wide AI/WhatsApp widgets.
+ * Uses the official YEI logo and brand colors. Loaded ONLY on
+ * pages that embed the component (program pages + dashboards).
+ * ============================================================
+ */
+
+.ymdep-ai {
+  --ai-navy: #1F3864;
+  --ai-navy-dark: #16294a;
+  --ai-navy-light: #2c4a80;
+  --ai-gold: #C9971A;
+  --ai-gold-soft: #ffd878;
+  --ai-bg: #F8F9FA;
+  --ai-border: #e5e9ef;
+  font-family: var(--font-body, 'Open Sans', sans-serif);
+  background: #fff;
+  border: 1px solid var(--ai-border);
+  border-radius: 18px;
+  box-shadow: var(--shadow-md, 0 6px 22px rgba(31,56,100,.10));
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  height: 620px;
+  max-height: 78vh;
+}
+
+/* Header */
+.ymdep-ai__header {
+  background: linear-gradient(90deg, var(--ai-navy) 0%, var(--ai-navy-light) 100%);
+  color: #fff;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.ymdep-ai__logo {
+  width: 44px; height: 44px; border-radius: 50%;
+  object-fit: contain; background: #fff;
+  padding: 4px; flex-shrink: 0;
+  border: 2px solid rgba(255,255,255,.25);
+}
+.ymdep-ai__name { font-family: var(--font-head, 'Poppins', sans-serif); font-weight: 800; font-size: 1.05rem; line-height: 1.1; }
+.ymdep-ai__sub { font-size: .72rem; color: rgba(255,255,255,.82); }
+.ymdep-ai__status { margin-left: auto; font-size: .7rem; color: #bff0cd; display: flex; align-items: center; gap: 5px; }
+.ymdep-ai__status .dot { width: 8px; height: 8px; border-radius: 50%; background: #2ecc71; }
+
+/* Messages */
+.ymdep-ai__body {
+  flex: 1; overflow-y: auto; background: var(--ai-bg);
+  padding: 16px; display: flex; flex-direction: column; gap: 12px;
+  scroll-behavior: smooth;
+}
+.ymdep-ai__msg { display: flex; gap: 8px; max-width: 100%; }
+.ymdep-ai__msg--user { justify-content: flex-end; }
+.ymdep-ai__msg--bot { justify-content: flex-start; }
+.ymdep-ai__avatar {
+  width: 32px; height: 32px; border-radius: 50%; object-fit: contain;
+  background: #fff; padding: 2px; border: 1px solid var(--ai-border); flex-shrink: 0; margin-top: 2px;
+}
+.ymdep-ai__bubble {
+  max-width: 84%; padding: 10px 14px; border-radius: 14px;
+  font-size: .9rem; line-height: 1.6; color: #2b2b2b; word-wrap: break-word; overflow-wrap: break-word;
+  white-space: pre-wrap;
+}
+.ymdep-ai__msg--user .ymdep-ai__bubble { background: var(--ai-navy); color: #fff; border-bottom-right-radius: 4px; }
+.ymdep-ai__msg--bot .ymdep-ai__bubble { background: #fff; border: 1px solid var(--ai-border); border-bottom-left-radius: 4px; }
+
+/* Lightweight markdown-ish formatting inside bot bubbles */
+.ymdep-ai__bubble strong { font-weight: 700; color: var(--ai-navy); }
+.ymdep-ai__msg--user .ymdep-ai__bubble strong { color: #fff; }
+.ymdep-ai__bubble ul { margin: 6px 0 6px 18px; padding: 0; }
+.ymdep-ai__bubble ol { margin: 6px 0 6px 20px; padding: 0; }
+.ymdep-ai__bubble a { color: var(--ai-navy); text-decoration: underline; }
+
+/* Sources */
+.ymdep-ai__sources {
+  margin-top: 6px; padding-top: 6px; border-top: 1px dashed var(--ai-border);
+  font-size: .76rem; color: #595959; display: flex; flex-direction: column; gap: 3px;
+}
+.ymdep-ai__source-tag { font-size: .66rem; font-weight: 700; text-transform: uppercase; letter-spacing: .5px; }
+.ymdep-ai__source-tag--ymdep { color: var(--ai-navy); }
+.ymdep-ai__source-tag--web { color: var(--ai-gold); }
+.ymdep-ai__sources a { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Quick actions */
+.ymdep-ai__quick {
+  display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 14px 0;
+  background: #fff;
+}
+.ymdep-ai__qbtn {
+  font-size: .74rem; border: 1px solid var(--ai-border); background: var(--ai-bg);
+  border-radius: 20px; padding: 5px 12px; color: #595959; transition: all .15s;
+}
+.ymdep-ai__qbtn:hover { border-color: var(--ai-navy); color: var(--ai-navy); background: #fff; }
+
+/* Footer / input */
+.ymdep-ai__footer {
+  display: flex; gap: 8px; padding: 12px 14px; border-top: 1px solid var(--ai-border); background: #fff;
+}
+.ymdep-ai__input {
+  flex: 1; border: 1px solid var(--ai-border); border-radius: 22px;
+  padding: 8px 14px; font-size: .9rem; outline: none; transition: border .15s;
+}
+.ymdep-ai__input:focus { border-color: var(--ai-navy); }
+.ymdep-ai__send {
+  border: 0; background: var(--ai-navy); color: #fff; width: 42px; height: 42px;
+  border-radius: 50%; font-size: .95rem; cursor: pointer; flex-shrink: 0; transition: background .15s;
+}
+.ymdep-ai__send:hover { background: var(--ai-gold); }
+
+/* Typing indicator */
+.ymdep-ai__typing { color: #999; font-style: italic; }
+
+/* Context banner */
+.ymdep-ai__ctx {
+  padding: 6px 14px; background: #fff8e6; border-bottom: 1px solid #f0d080;
+  font-size: .76rem; color: #6b4200; display: flex; align-items: center; gap: 6px;
+}
+
+/* Error / empty states */
+.ymdep-ai__notice {
+  text-align: center; color: #595959; font-size: .85rem; padding: 12px 6px;
+}
+
+/* Toggle button used inside dashboards */
+.ymdep-ai__toggle-open {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--ai-navy); color: #fff; border: 0; border-radius: 12px;
+  padding: 10px 18px; font-weight: 600; cursor: pointer;
+}
+.ymdep-ai__toggle-open:hover { background: var(--ai-gold); color: #fff; }
+
+/* Responsive */
+@media (max-width: 575.98px) {
+  .ymdep-ai { height: 74vh; max-height: 76vh; border-radius: 14px; }
+  .ymdep-ai__bubble { max-width: 90%; font-size: .86rem; }
+  .ymdep-ai__qbtn { font-size: .7rem; }
+}

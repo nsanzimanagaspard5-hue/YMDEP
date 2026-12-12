@@ -1,0 +1,7 @@
+/* Financial Literacy pillar accent overrides */
+body.pillar-financial_literacy .ymdep-navbar,
+body.pillar-financial_literacy .page-header,
+body.pillar-financial_literacy .cta-band { background: linear-gradient(135deg, #a87a10 0%, var(--financial) 100%); }
+.pillar-accent-line { height: 5px; width: 64px; border-radius: 4px; background: #C9971A; margin: .8rem 0 1.2rem; }
+.pillar-hero { background: linear-gradient(135deg, #9e6f0c 0%, #C9971A 60%, #ddb04a 100%); color: #fff; padding: 4rem 0; }
+.pillar-hero h1 { color: #fff; }

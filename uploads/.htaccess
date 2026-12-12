@@ -1,0 +1,9 @@
+# Protect uploads: disable PHP execution and block listing
+Options -Indexes
+RemoveHandler .php .phtml .php3 .php4 .php5
+RemoveType .php .phtml
+php_flag engine off
+
+<FilesMatch "\.(php|phtml|php3|php4|php5|pht)$">
+  Require all denied
+</FilesMatch>

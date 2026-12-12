@@ -1,0 +1,24 @@
+# ── YEI root security rules ──────────────────────────────────
+# These internal credential documents must never be downloadable.
+# The AI indexer already refuses to index them; this blocks direct HTTP
+# access as well. Keep the filenames in sync if they are renamed.
+<FilesMatch "(?i)^YMDEP[ _-]?Paypack.*\.docx$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Do not serve hidden files such as .env, .git or editor backups.
+<FilesMatch "(^\.|~$|\.(bak|old|orig|swp)$)">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>

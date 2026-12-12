@@ -1,0 +1,7 @@
+/* Mental Health pillar accent overrides */
+body.pillar-mental_health .ymdep-navbar,
+body.pillar-mental_health .page-header,
+body.pillar-mental_health .cta-band { background: linear-gradient(135deg, #237147 0%, var(--mental) 100%); }
+.pillar-accent-line { height: 5px; width: 64px; border-radius: 4px; background: #2E8B57; margin: .8rem 0 1.2rem; }
+.pillar-hero { background: linear-gradient(135deg, #226b44 0%, #2E8B57 60%, #4aa677 100%); color: #fff; padding: 4rem 0; }
+.pillar-hero h1 { color: #fff; }

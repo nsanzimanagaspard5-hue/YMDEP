@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /auth/
+Disallow: /api/
+Disallow: /cron/
+Disallow: /dashboard/
+Disallow: /includes/
+Disallow: /modules/
+Disallow: /uploads/avatars/
+Disallow: /uploads/community/
+Disallow: /config/
+Disallow: /database/ymdep.sql
+
+Sitemap: https://ymdep.rw/sitemap.php

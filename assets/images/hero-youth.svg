@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 560 420" width="560" height="420" role="img" aria-label="Rwandan youth learning digital skills together">
+  <defs>
+    <clipPath id="heroClip">
+      <rect width="560" height="420" rx="20"/>
+    </clipPath>
+    <linearGradient id="heroOverlay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="rgba(31,56,100,0.15)"/>
+      <stop offset="1" stop-color="rgba(31,56,100,0.55)"/>
+    </linearGradient>
+  </defs>
+  <!-- Real photo: African students with laptops (Unsplash) -->
+  <image clip-path="url(#heroClip)" href="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=560&h=420&fit=crop&auto=format" x="0" y="0" width="560" height="420" preserveAspectRatio="xMidYMid slice"/>
+  <!-- Gradient overlay for text readability -->
+  <rect width="560" height="420" rx="20" fill="url(#heroOverlay)"/>
+  <!-- Bottom label bar -->
+  <rect x="0" y="360" width="560" height="60" rx="0" fill="rgba(31,56,100,0.72)"/>
+  <rect x="0" y="360" width="560" height="60" rx="0" fill="rgba(31,56,100,0.72)"/>
+  <text x="24" y="388" font-family="Poppins,Arial,sans-serif" font-size="13" font-weight="700" fill="#ffd878">YEI Digital Literacy Session</text>
+  <text x="24" y="408" font-family="Open Sans,Arial,sans-serif" font-size="11" fill="rgba(255,255,255,0.85)">Live training · Kigali, Rwanda</text>
+  <!-- Live badge -->
+  <rect x="460" y="372" width="76" height="26" rx="13" fill="#e74c3c"/>
+  <circle cx="474" cy="385" r="4" fill="#fff"/>
+  <text x="482" y="389" font-family="Poppins,Arial,sans-serif" font-size="11" font-weight="700" fill="#fff">LIVE</text>
+</svg>
